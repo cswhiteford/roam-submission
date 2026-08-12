@@ -2,9 +2,9 @@
 
 A small, full-stack stay-booking app: search stays, view details and reviews, and complete a mocked checkout that produces a real, persisted booking.
 
-**Live demo:** _add your deployed URLs here after deploying_
-- Frontend: `https://roam-frontend.vercel.app`
-- Backend: `https://roam-backend.onrender.com`
+**Live demo:**
+- Frontend: `https://roam-frontend-rust.vercel.app`
+- Backend: `https://roam-backend-ih5s.onrender.com`
 
 ---
 
