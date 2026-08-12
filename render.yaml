@@ -12,9 +12,9 @@ services:
         value: 4000
       - key: JWT_SECRET
         generateValue: true
-      - key: DATA_DIR
-        value: /data
-    disk:
-      name: roam-data
-      mountPath: /data
-      sizeGB: 1
+    # NOTE: Render's free tier does not support persistent disks. Without one,
+    # this service's SQLite file resets on every redeploy, restart, or
+    # inactivity spin-down (free services sleep after 15 min idle). That's an
+    # accepted tradeoff for a free-tier demo deployment — see README.md.
+    # To get real persistence, upgrade `plan` to `starter` (or higher) and
+    # re-add a `disk` block with a `DATA_DIR` env var pointing at its mount path.
