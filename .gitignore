@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.env
+*.local
+
+# SQLite runtime files (seeded fresh on each environment)
+*.db
+*.db-shm
+*.db-wal
+
+# Editor / OS
+.DS_Store
+.vscode/
+*.log
+
+# TypeScript build artifacts
+*.tsbuildinfo
