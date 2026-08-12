@@ -1,4 +1,4 @@
-import { useState, type FormEvent } from 'react';
+import { useEffect, useState, type FormEvent } from 'react';
 import type { SearchFilters } from '@/types';
 
 interface SearchBarProps {
@@ -11,6 +11,16 @@ export function SearchBar({ initialFilters, onSearch }: SearchBarProps) {
   const [guests, setGuests] = useState(initialFilters.guests ?? '');
   const [maxPrice, setMaxPrice] = useState(initialFilters.maxPrice ?? '');
 
+  // Keep the inputs in sync with the active filters (e.g. after "Clear filters"
+  // or a browser back/forward navigation changes the URL elsewhere). Without
+  // this, a value left in one field from an earlier search can silently keep
+  // applying to a later search that only touched a different field.
+  useEffect(() => {
+    setCity(initialFilters.city ?? '');
+    setGuests(initialFilters.guests ?? '');
+    setMaxPrice(initialFilters.maxPrice ?? '');
+  }, [initialFilters.city, initialFilters.guests, initialFilters.maxPrice]);
+
   function handleSubmit(e: FormEvent) {
     e.preventDefault();
     onSearch({ city: city.trim() || undefined, guests: guests || undefined, maxPrice: maxPrice || undefined });
@@ -20,7 +30,7 @@ export function SearchBar({ initialFilters, onSearch }: SearchBarProps) {
     <form
       onSubmit={handleSubmit}
       aria-label="Search stays"
-      className="grid grid-cols-1 gap-px overflow-hidden rounded-card border border-ink bg-ink shadow-lifted sm:grid-cols-[2fr_1fr_1fr_auto]"
+      className="grid grid-cols-1 gap-px overflow-hidden rounded-card border border-white/10 bg-ink shadow-lifted sm:grid-cols-[2fr_1fr_1fr_auto]"
     >
       <label className="flex flex-col gap-1 bg-paper px-4 py-3">
         <span className="font-mono text-[11px] uppercase tracking-wider text-ink-muted">Destination</span>

@@ -89,6 +89,94 @@ const stays = [
     image_url: 'https://picsum.photos/seed/nyc-brownstone/800/600',
     amenities: JSON.stringify(['Wifi', 'Kitchen', 'Garden', 'Washer', 'Workspace']),
   },
+  {
+    title: 'Trastevere Apartment Above a Trattoria',
+    description:
+      'A two-room flat in the middle of Rome\'s most walkable neighborhood, with the smell of fresh bread drifting up most mornings. Cobblestones outside, air conditioning inside.',
+    city: 'Rome',
+    country: 'Italy',
+    price_per_night: 152,
+    max_guests: 4,
+    image_url: 'https://picsum.photos/seed/rome-apartment/800/600',
+    amenities: JSON.stringify(['Wifi', 'Air conditioning', 'Kitchen', 'Elevator']),
+  },
+  {
+    title: 'Desert Adobe with Star-Watching Deck',
+    description:
+      'A hand-built adobe house on the edge of town, with a rooftop deck made for watching the sky go from sunset orange to a genuinely dark, star-heavy night.',
+    city: 'Taos',
+    country: 'United States',
+    price_per_night: 121,
+    max_guests: 4,
+    image_url: 'https://picsum.photos/seed/taos-adobe/800/600',
+    amenities: JSON.stringify(['Wifi', 'Fireplace', 'Rooftop deck', 'Parking']),
+  },
+  {
+    title: 'Container-Style Studio Above the Harbor',
+    description:
+      'A cleverly stacked micro-studio built from shipping containers, with a wall of windows facing the fishing boats. Small footprint, big view.',
+    city: 'Reykjavik',
+    country: 'Iceland',
+    price_per_night: 134,
+    max_guests: 2,
+    image_url: 'https://picsum.photos/seed/reykjavik-studio/800/600',
+    amenities: JSON.stringify(['Wifi', 'Heating', 'Harbor view', 'Kitchenette']),
+  },
+  {
+    title: 'Riad with a Rooftop Plunge Pool',
+    description:
+      'A restored riad tucked behind an unmarked door in the medina, built around a tiled courtyard. The rooftop has a small plunge pool and a view over the rooftops to the mountains.',
+    city: 'Marrakech',
+    country: 'Morocco',
+    price_per_night: 98,
+    max_guests: 5,
+    image_url: 'https://picsum.photos/seed/marrakech-riad/800/600',
+    amenities: JSON.stringify(['Wifi', 'Rooftop pool', 'Breakfast included', 'Air conditioning']),
+  },
+  {
+    title: 'Glass Cabin in the Pines',
+    description:
+      'Floor-to-ceiling glass on three sides, tucked into a pine forest twenty minutes from the ski lifts. Wood stove for the cold nights, hot tub on the deck.',
+    city: 'Whistler',
+    country: 'Canada',
+    price_per_night: 245,
+    max_guests: 6,
+    image_url: 'https://picsum.photos/seed/whistler-cabin/800/600',
+    amenities: JSON.stringify(['Wifi', 'Hot tub', 'Wood stove', 'Ski storage', 'Parking']),
+  },
+  {
+    title: 'Terrace House Near the Night Markets',
+    description:
+      'A narrow shophouse-style terrace, fully air-conditioned, five minutes on foot from the night market stalls. Rooftop laundry area doubles as a decent sunset spot.',
+    city: 'Chiang Mai',
+    country: 'Thailand',
+    price_per_night: 54,
+    max_guests: 3,
+    image_url: 'https://picsum.photos/seed/chiangmai-terrace/800/600',
+    amenities: JSON.stringify(['Wifi', 'Air conditioning', 'Washer', 'Rooftop access']),
+  },
+  {
+    title: 'Fjordside Cottage with a Rowboat',
+    description:
+      'A red timber cottage on the edge of a fjord, with a small rowboat included for exploring the coastline. Nearest neighbor is a twenty-minute walk away.',
+    city: 'Bergen',
+    country: 'Norway',
+    price_per_night: 168,
+    max_guests: 4,
+    image_url: 'https://picsum.photos/seed/bergen-cottage/800/600',
+    amenities: JSON.stringify(['Wifi', 'Rowboat included', 'Fireplace', 'Kitchen']),
+  },
+  {
+    title: 'Colonial Courtyard House',
+    description:
+      'A restored colonial-era house built around a shaded central courtyard, in the heart of the old town. High ceilings, original tilework, a genuinely quiet interior despite the busy street outside.',
+    city: 'Cartagena',
+    country: 'Colombia',
+    price_per_night: 87,
+    max_guests: 4,
+    image_url: 'https://picsum.photos/seed/cartagena-courtyard/800/600',
+    amenities: JSON.stringify(['Wifi', 'Air conditioning', 'Courtyard', 'Kitchen']),
+  },
 ];
 
 const sampleReviews = [

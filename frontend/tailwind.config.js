@@ -4,28 +4,28 @@ export default {
   theme: {
     extend: {
       colors: {
-        fog: '#F5F6F1',
-        paper: '#FFFDF8',
+        fog: '#F7F8FA',
+        paper: '#FFFFFF',
         ink: {
-          DEFAULT: '#14203B',
+          DEFAULT: '#101B34',
           light: '#2A3B5F',
-          muted: '#5C6B8A',
+          muted: '#606D89',
         },
         amber: {
-          DEFAULT: '#E2A73E',
-          dark: '#C68B26',
-          light: '#F3D9A4',
+          DEFAULT: '#F0A428',
+          dark: '#D6870E',
+          light: '#FCE4B8',
         },
         seaglass: {
-          DEFAULT: '#4C7A73',
-          dark: '#365B55',
-          light: '#DCE9E6',
+          DEFAULT: '#2F6F63',
+          dark: '#1F4E45',
+          light: '#DCEAE6',
         },
         stamp: {
           DEFAULT: '#C1443C',
           light: '#F5D9D6',
         },
-        line: '#DEDACD',
+        line: '#E3E6EC',
       },
       fontFamily: {
         display: ['Fraunces', 'ui-serif', 'Georgia', 'serif'],

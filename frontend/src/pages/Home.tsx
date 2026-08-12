@@ -28,13 +28,13 @@ export function Home() {
 
   return (
     <div>
-      <section className="border-b border-line bg-paper">
+      <section className="border-b border-ink bg-ink">
         <div className="mx-auto max-w-6xl px-5 py-14 sm:px-8 sm:py-20">
-          <p className="font-mono text-xs uppercase tracking-[0.2em] text-seaglass-dark">Departures, worldwide</p>
-          <h1 className="mt-3 max-w-2xl font-display text-4xl font-semibold leading-tight text-ink sm:text-5xl">
+          <p className="font-mono text-xs uppercase tracking-[0.2em] text-amber">Departures, worldwide</p>
+          <h1 className="mt-3 max-w-2xl font-display text-4xl font-semibold leading-tight text-fog sm:text-5xl">
             Stays with a story, not a chain.
           </h1>
-          <p className="mt-4 max-w-xl text-base text-ink-muted">
+          <p className="mt-4 max-w-xl text-base text-fog/70">
             Every place on Roam is picked for something specific — a view, a neighborhood, a host who actually
             answers. Search by destination, or just start browsing.
           </p>

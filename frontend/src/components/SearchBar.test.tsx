@@ -26,4 +26,19 @@ describe('SearchBar', () => {
 
     expect(onSearch).toHaveBeenCalledWith({ city: undefined, guests: undefined, maxPrice: undefined });
   });
+
+  it('resets stale field values when the active filters change externally', () => {
+    // Regression test: a value typed into one field (e.g. guests) used to
+    // persist in local state even after filters were cleared/changed
+    // elsewhere (like the "Clear filters" button), silently re-applying to
+    // the next search and hiding results that should have matched.
+    const onSearch = vi.fn();
+    const { rerender } = render(<SearchBar initialFilters={{ city: 'Italy', guests: '6' }} onSearch={onSearch} />);
+
+    expect(screen.getByLabelText(/guests/i)).toHaveValue(6);
+
+    rerender(<SearchBar initialFilters={{ city: 'Italy' }} onSearch={onSearch} />);
+
+    expect(screen.getByLabelText(/guests/i)).toHaveValue(null);
+  });
 });
