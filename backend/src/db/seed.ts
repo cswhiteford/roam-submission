@@ -1,3 +1,4 @@
+import 'dotenv/config';
 import { db, initSchema } from './index.js';
 
 const stays = [
